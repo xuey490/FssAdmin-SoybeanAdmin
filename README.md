@@ -2,7 +2,7 @@
 
 ---
 
-<p align="center">
+<p align="left">
   基于 <a href="https://github.com/soybeanjs/soybean-admin">Soybean Admin</a> 二次开发的 FssAdmin 管理端前端<br/>
   对接 FssPHP框架自研后端 API，提供企业级中后台完整解决方案, 跟FssAdmin(Art Design Pro适配版）两个前端共用一个后台。
 </p>
