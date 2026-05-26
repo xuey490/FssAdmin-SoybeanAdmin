@@ -19,7 +19,7 @@
 
 ## 项目介绍
 
-**FssAdmin 后台管理系统 SoybeanAdmin 适配版**（`back/`）是 FssAdmin 全栈 monorepo 中的 **Soybean Admin 前端工程**，基于 [Soybean Admin Element Plus 版](https://github.com/soybeanjs/soybean-admin)（`@sa/elp`）深度定制，与项目根目录下的 **FssAdmin 后端** 配套使用。
+**FssAdmin 后台管理系统 SoybeanAdmin 适配版** 是 FssAdmin 全栈 monorepo 中的 **Soybean Admin 前端工程**，基于 [Soybean Admin Element Plus 版](https://github.com/soybeanjs/soybean-admin)（`@sa/elp`）深度定制，搭配 **FssAdmin 后端** 程序使用。
 
 本前端采用前后分离架构，通过 REST API 与后端通信，已实现：
 
