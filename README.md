@@ -3,7 +3,7 @@
 ---
 
 <p align="left">
-  基于 <a href="https://github.com/soybeanjs/soybean-admin">Soybean Admin</a> 二次开发的 FssAdmin 管理端前端<br/>
+  基于 <a href="https://github.com/soybeanjs/soybean-admin">Soybean Admin</a> 二次开发的 FssAdmin 管理系统的前端<br/>
   对接 FssPHP框架自研后端 API，提供企业级中后台完整解决方案, 跟FssAdmin(Art Design Pro适配版）两个前端共用一个后台。
 </p>
 
@@ -42,7 +42,7 @@
 | 路由自动化 | `@elegant-router/vue` 文件路由 + 后端菜单动态注册 |
 | 请求统一 | `@sa/axios` 封装，自动携带 JWT、统一解包 `data` |
 | 业务完备 | 已对接 FssAdmin 全模块 API，非空壳模板 |
-| 工作流可视化 | 集成 `@vue-flow` 流程设计器与审批组件 |
+| 工作流可视化 | 集成 `@antflow design , @vue-flow` 流程设计器与审批组件 |
 
 ### 在线演示
 
