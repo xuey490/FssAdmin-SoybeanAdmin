@@ -31,7 +31,7 @@
 - 内容管理（文章 CMS）
 - 多租户 SaaS 场景下的菜单与数据隔离
 
-与https://github.com/xuey490/FssAdmin仓库中的 `web/`（Art Design Pro 版）**共用同一套后端 API**，可按团队 UI 偏好选择其一或双端并行维护。
+与<a href="https://github.com/xuey490/FssAdmin">FssAdmin</a> 仓库中的 `web/`（Art Design Pro 版）**共用同一套后端 API**，可按团队 UI 偏好选择其一或双端并行维护。
 
 ### 为什么选择本版本
 
