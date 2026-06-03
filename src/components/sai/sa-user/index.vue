@@ -277,7 +277,7 @@
 
     await nextTick()
     const current = userList.value.find((row) => selectedIds.has(row.id)) || null
-    tableRef.value.setCurrentRow(current)
+    tableRef.value.setCurrentRow(current ?? undefined)
   }
 
   // 获取用户列表
@@ -335,7 +335,7 @@
       if (props.multiple) {
         tableRef.value.clearSelection()
       } else {
-        tableRef.value.setCurrentRow(null)
+        tableRef.value.setCurrentRow(undefined)
       }
     }
   }

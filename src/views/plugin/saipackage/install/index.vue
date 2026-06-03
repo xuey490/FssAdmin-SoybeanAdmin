@@ -79,7 +79,7 @@
                 <ElLink
                   v-if="row.npm_dependent_wait_install === 1"
                   type="primary"
-                  @click="handleExecFront(row)"
+                  @click="handleExecFront(row as SaipackageAppInfo)"
                 >
                   <SvgIcon icon="ri:download-line" class="mr-1" />点击安装
                 </ElLink>
@@ -92,7 +92,7 @@
                 <ElLink
                   v-if="row.composer_dependent_wait_install === 1"
                   type="primary"
-                  @click="handleExecBackend(row)"
+                  @click="handleExecBackend(row as SaipackageAppInfo)"
                 >
                   <SvgIcon icon="ri:download-line" class="mr-1" />点击安装
                 </ElLink>
@@ -107,7 +107,7 @@
                     title="确定要安装当前插件吗?"
                     confirm-button-text="确定"
                     cancel-button-text="取消"
-                    @confirm="handleInstall(row)"
+                    @confirm="handleInstall(row as SaipackageAppInfo)"
                   >
                     <template #reference>
                       <ElLink type="warning">
@@ -119,7 +119,7 @@
                     title="确定要卸载当前插件吗?"
                     confirm-button-text="确定"
                     cancel-button-text="取消"
-                    @confirm="handleUninstall(row)"
+                    @confirm="handleUninstall(row as SaipackageAppInfo)"
                   >
                     <template #reference>
                       <ElLink type="danger">

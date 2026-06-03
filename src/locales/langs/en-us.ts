@@ -169,6 +169,8 @@ const local: App.I18n.Schema = {
     dashboard_hrm: 'HRM',
     dashboard_sponsor: 'Sponsor',
     'dashboard_user-center': 'User Center',
+    'demo-route': 'Demo Route',
+    'demo-route_child': 'Demo Child',
     document: 'Document',
     document_project: 'Project Document',
     'document_project-link': 'Project Document(External Link)',
@@ -258,6 +260,8 @@ const local: App.I18n.Schema = {
     exception_403: '403',
     exception_404: '404',
     exception_500: '500',
+    example: 'Examples',
+    example_forms: 'WinSelector Demo',
     plugin: 'Plugin',
     plugin_copy: 'Copy',
     plugin_charts: 'Charts',
@@ -296,7 +300,15 @@ const local: App.I18n.Schema = {
     safeguard_server: 'Server',
     tool: 'System Tools',
     tool_code: 'Code Generator',
-    tool_crontab: 'Cron Jobs'
+    tool_crontab: 'Cron Jobs',
+    ai: 'AI Models',
+    'ai_article-category': 'Article Categories',
+    'ai_article-tag': 'Article Tags',
+    ai_provider: 'AI Providers',
+    ai_model: 'AI Models',
+    ai_log: 'AI Logs',
+    ai_prompt: 'Prompt Tools',
+    ai_workflow: 'Article Workflow'
   },
   page: {
     login: {

@@ -169,6 +169,8 @@ const local: App.I18n.Schema = {
     dashboard_hrm: '人事管理',
     dashboard_sponsor: '赞助',
     'dashboard_user-center': '个人中心',
+    'demo-route': '演示路由',
+    'demo-route_child': '演示子页面',
     document: '文档',
     document_project: '项目文档',
     'document_project-link': '项目文档(外链)',
@@ -258,6 +260,8 @@ const local: App.I18n.Schema = {
     exception_403: '403',
     exception_404: '404',
     exception_500: '500',
+    example: '组件示例',
+    example_forms: '弹窗测试',
     plugin: '插件示例',
     plugin_copy: '剪贴板',
     plugin_charts: '图表',
@@ -296,7 +300,15 @@ const local: App.I18n.Schema = {
     safeguard_server: '服务监控',
     tool: '系统工具',
     tool_code: '代码生成',
-    tool_crontab: '定时任务'
+    tool_crontab: '定时任务',
+    ai: 'AI 大模型',
+    'ai_article-category': '文章分类',
+    'ai_article-tag': '文章标签',
+    ai_provider: 'AI 供应商',
+    ai_model: 'AI 模型',
+    ai_log: 'AI 日志',
+    ai_prompt: 'Prompt 工具',
+    ai_workflow: '文章工作流'
   },
   page: {
     login: {

@@ -256,7 +256,7 @@ function openConfigManage() {
           >
             <ElTableColumn label="选中" width="80" align="center">
               <template #default="{ row }">
-                <ElRadio v-model="selectedId" :value="row.id" @update:model-value="handleGroupChange(row)" />
+                <ElRadio v-model="selectedId" :value="row.id" @update:model-value="handleGroupChange(row as Api.Config.ConfigGroup)" />
               </template>
             </ElTableColumn>
             <ElTableColumn v-for="col in groupColumns" :key="col.prop" v-bind="col" />

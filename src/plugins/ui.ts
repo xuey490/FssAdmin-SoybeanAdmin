@@ -1,5 +1,5 @@
 /** global table column align */
-ElTable.TableColumn.props.align = {
+(ElTable.TableColumn as Record<string, any>).props.align = {
   type: String,
   default: 'center'
 };
